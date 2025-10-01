@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/myprofile-deployment/static/css/main.331534dd.css",
+    "main.js": "/myprofile-deployment/static/js/main.3dccfbcc.js",
+    "index.html": "/myprofile-deployment/index.html",
+    "main.331534dd.css.map": "/myprofile-deployment/static/css/main.331534dd.css.map",
+    "main.3dccfbcc.js.map": "/myprofile-deployment/static/js/main.3dccfbcc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.331534dd.css",
+    "static/js/main.3dccfbcc.js"
+  ]
+}
